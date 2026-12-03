@@ -13,3 +13,5 @@ Crew Telegram access: Mayder's messages silently dropped — not in TELEGRAM_ALL
 Mayder (Gerald's wife) handles trip planning and logistics for the family — road trips, hotels, itineraries. She cares about healthy food and initiated meal planning for the NorCal trip.
 §
 Mayder doesn't drink alcohol before 5pm — plan daytime activities around non-drinking activities, save wine/tasting for after 5.
+§
+In the "Jolie Rousse Owners" Telegram group, all messages reach the agent labeled as "magicg" — individual senders are NOT distinguishable. Mayder's nickname is "dedere" and she IS in this group. Do not claim her messages aren't arriving; they are, just indistinguishable from Gerald's.
